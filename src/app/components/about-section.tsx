@@ -1,6 +1,4 @@
 import { ChevronLeft, ChevronRight } from 'lucide-react';
-// Figma Make exports assets with a custom "figma:asset" resolver.
-// For a normal Vite deployment, import the file from /src/assets instead.
 import aboutImage from '@/assets/d554f8bdd813971d0dccf0b727faa903ffd8b04e.png';
 
 export function AboutSection() {

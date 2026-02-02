@@ -1,6 +1,4 @@
 import { Button } from '@/app/components/ui/button';
-// Figma Make exports assets with a custom "figma:asset" resolver.
-// For a normal Vite deployment, import the file from /src/assets instead.
 import voidBgImage from '@/assets/528daf536c87f569d382c6778a397da9db8764c0.png';
 
 export function EnterVoidSection() {

@@ -11,11 +11,13 @@ interface TimeLeft {
 
 export function CountdownSection() {
   const calculateTimeLeft = (): TimeLeft => {
-    // Fixed target date (UTC): April 21, 2026
+    // Set target date to 2 months and 19 days from now
     const now = new Date();
-    const target = new Date(Date.UTC(2026, 3, 21, 0, 0, 0));
-
-    const difference = target.getTime() - now.getTime();
+    const target = new Date(now);
+    target.setMonth(target.getMonth() + 2);
+    target.setDate(target.getDate() + 19);
+    
+    const difference = target.getTime() - new Date().getTime();
     
     if (difference > 0) {
       const totalDays = Math.floor(difference / (1000 * 60 * 60 * 24));
